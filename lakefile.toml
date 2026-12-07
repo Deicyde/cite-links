@@ -1,0 +1,15 @@
+name = "cite-links"
+defaultTargets = ["CiteLinks", "cite-links"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "CiteLinks"
+
+[[lean_exe]]
+name = "cite-links"
+root = "CiteLinks.Main"
